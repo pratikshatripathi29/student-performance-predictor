@@ -93,10 +93,3 @@ pip install -r requirements-dev.txt
 pytest -q
 ```
 
-## Deployment
-
-Streamlit Community Cloud, main file `app.py`. Steps and troubleshooting in [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md).
-
-## Credits
-
-Cortez, P. (2008). *Student Performance* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5TG7T (CC BY 4.0).
