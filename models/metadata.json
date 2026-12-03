@@ -1,0 +1,910 @@
+{
+  "selected_model": "Decision Tree",
+  "calibrated": true,
+  "class_names": [
+    "At Risk",
+    "Needs Improvement",
+    "Performing Well"
+  ],
+  "thresholds": {
+    "at_risk_below": 10,
+    "performing_well_from": 14
+  },
+  "n_students": 395,
+  "n_train": 316,
+  "n_test": 79,
+  "majority_class_baseline_accuracy": 0.4177215189873418,
+  "results": {
+    "Logistic Regression": {
+      "best_params": {
+        "C": 0.1
+      },
+      "cv_f1_macro": 0.8518844316097418,
+      "test": {
+        "accuracy": 0.8860759493670886,
+        "precision_macro": 0.8949749940462014,
+        "recall_macro": 0.8878010878010878,
+        "f1_macro": 0.8911213164944508,
+        "roc_auc_ovr": 0.9673556083999487,
+        "log_loss": 0.37243042121804315,
+        "brier": 0.07034678903331254,
+        "per_class_f1": [
+          0.8846153846153846,
+          0.8656716417910447,
+          0.9230769230769231
+        ],
+        "per_class_recall": [
+          0.8846153846153846,
+          0.8787878787878788,
+          0.9
+        ],
+        "confusion_matrix": [
+          [
+            23,
+            3,
+            0
+          ],
+          [
+            3,
+            29,
+            1
+          ],
+          [
+            0,
+            2,
+            18
+          ]
+        ]
+      }
+    },
+    "Decision Tree": {
+      "best_params": {
+        "max_depth": 3,
+        "min_samples_leaf": 3
+      },
+      "cv_f1_macro": 0.877461991257183,
+      "test": {
+        "accuracy": 0.8987341772151899,
+        "precision_macro": 0.9139194139194139,
+        "recall_macro": 0.8979020979020979,
+        "f1_macro": 0.9047789156148288,
+        "roc_auc_ovr": 0.9606984226963093,
+        "log_loss": 0.3364156385842115,
+        "brier": 0.055047268352002965,
+        "per_class_f1": [
+          0.8846153846153846,
+          0.8823529411764706,
+          0.9473684210526315
+        ],
+        "per_class_recall": [
+          0.8846153846153846,
+          0.9090909090909091,
+          0.9
+        ],
+        "confusion_matrix": [
+          [
+            23,
+            3,
+            0
+          ],
+          [
+            3,
+            30,
+            0
+          ],
+          [
+            0,
+            2,
+            18
+          ]
+        ]
+      }
+    },
+    "Random Forest": {
+      "best_params": {
+        "max_depth": 6,
+        "min_samples_leaf": 1,
+        "n_estimators": 400
+      },
+      "cv_f1_macro": 0.8595969979849455,
+      "test": {
+        "accuracy": 0.8987341772151899,
+        "precision_macro": 0.9102132435465768,
+        "recall_macro": 0.9044677544677544,
+        "f1_macro": 0.9070237938162466,
+        "roc_auc_ovr": 0.9642520671503861,
+        "log_loss": 0.4584650808849459,
+        "brier": 0.08118830127694965,
+        "per_class_f1": [
+          0.8679245283018868,
+          0.8787878787878788,
+          0.9743589743589743
+        ],
+        "per_class_recall": [
+          0.8846153846153846,
+          0.8787878787878788,
+          0.95
+        ],
+        "confusion_matrix": [
+          [
+            23,
+            3,
+            0
+          ],
+          [
+            4,
+            29,
+            0
+          ],
+          [
+            0,
+            1,
+            19
+          ]
+        ]
+      }
+    }
+  },
+  "final_model_test": {
+    "accuracy": 0.9113924050632911,
+    "precision_macro": 0.9227729885057471,
+    "recall_macro": 0.9134421134421135,
+    "f1_macro": 0.916255674150411,
+    "roc_auc_ovr": 0.9644014464977745,
+    "log_loss": 0.32928164416827255,
+    "brier": 0.05276223567383048,
+    "per_class_f1": [
+      0.9090909090909091,
+      0.8923076923076924,
+      0.9473684210526315
+    ],
+    "per_class_recall": [
+      0.9615384615384616,
+      0.8787878787878788,
+      0.9
+    ],
+    "confusion_matrix": [
+      [
+        25,
+        1,
+        0
+      ],
+      [
+        4,
+        29,
+        0
+      ],
+      [
+        0,
+        2,
+        18
+      ]
+    ]
+  },
+  "ablation_without_previous_grades": {
+    "accuracy": 0.4430379746835443,
+    "precision_macro": 0.44448961156278227,
+    "recall_macro": 0.43053613053613055,
+    "f1_macro": 0.4329478219638403,
+    "roc_auc_ovr": 0.5744499290191786,
+    "log_loss": 2.8763736637055834,
+    "brier": 0.25471914377918997,
+    "per_class_f1": [
+      0.391304347826087,
+      0.4864864864864865,
+      0.42105263157894735
+    ],
+    "per_class_recall": [
+      0.34615384615384615,
+      0.5454545454545454,
+      0.4
+    ],
+    "confusion_matrix": [
+      [
+        9,
+        14,
+        3
+      ],
+      [
+        8,
+        18,
+        7
+      ],
+      [
+        3,
+        9,
+        8
+      ]
+    ]
+  },
+  "permutation_importance": [
+    {
+      "feature": "G2",
+      "importance": 0.5660247538182781,
+      "std": 0.04791553400187301
+    },
+    {
+      "feature": "G1",
+      "importance": 0.06108511316853208,
+      "std": 0.02110654190229532
+    },
+    {
+      "feature": "Fjob",
+      "importance": 0.024392810775695512,
+      "std": 0.013131815918978669
+    },
+    {
+      "feature": "age",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "studytime",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "failures",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "Fedu",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "Medu",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "freetime",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "famrel",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "goout",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "Dalc",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "health",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "Walc",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "absences",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "traveltime",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "school",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "sex",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "famsize",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "address",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "Pstatus",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "Mjob",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "reason",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "guardian",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "schoolsup",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "famsup",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "paid",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "activities",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "nursery",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "higher",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "internet",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "romantic",
+      "importance": 0.0,
+      "std": 0.0
+    }
+  ],
+  "permutation_importance_by_model": {
+    "Logistic Regression": [
+      {
+        "feature": "G2",
+        "importance": 0.4840214915251271,
+        "std": 0.05244347085379701
+      },
+      {
+        "feature": "G1",
+        "importance": 0.07193245660989753,
+        "std": 0.03514949774667251
+      },
+      {
+        "feature": "Walc",
+        "importance": 0.02360037648736129,
+        "std": 0.015592432376240138
+      },
+      {
+        "feature": "famrel",
+        "importance": 0.022626133404253863,
+        "std": 0.011107457113288557
+      },
+      {
+        "feature": "Medu",
+        "importance": 0.017200813667450875,
+        "std": 0.018644772303157447
+      },
+      {
+        "feature": "Pstatus",
+        "importance": 0.016145844205545677,
+        "std": 0.005449210822345218
+      },
+      {
+        "feature": "nursery",
+        "importance": 0.01590672451005256,
+        "std": 0.008505409899285039
+      },
+      {
+        "feature": "age",
+        "importance": 0.013588022993965687,
+        "std": 0.013209523904904034
+      },
+      {
+        "feature": "failures",
+        "importance": 0.011497641386786456,
+        "std": 0.014494022315045284
+      },
+      {
+        "feature": "Dalc",
+        "importance": 0.010860364304845882,
+        "std": 0.01550291771101342
+      },
+      {
+        "feature": "studytime",
+        "importance": 0.00663505273926932,
+        "std": 0.014268129862649397
+      },
+      {
+        "feature": "famsize",
+        "importance": 0.003925512585837149,
+        "std": 0.012531424845367952
+      },
+      {
+        "feature": "paid",
+        "importance": 0.0033877649619694417,
+        "std": 0.00517489645831472
+      },
+      {
+        "feature": "address",
+        "importance": 0.0020535273146058074,
+        "std": 0.004888372781105057
+      },
+      {
+        "feature": "famsup",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "absences",
+        "importance": -0.00034584594105301346,
+        "std": 0.011191232266377058
+      },
+      {
+        "feature": "higher",
+        "importance": -0.0011434339933354353,
+        "std": 0.004951612847406948
+      },
+      {
+        "feature": "romantic",
+        "importance": -0.0017245792266913195,
+        "std": 0.007419827638953725
+      },
+      {
+        "feature": "schoolsup",
+        "importance": -0.001729305562028749,
+        "std": 0.008239956174515785
+      },
+      {
+        "feature": "Mjob",
+        "importance": -0.002228555084587491,
+        "std": 0.009188677392204709
+      },
+      {
+        "feature": "health",
+        "importance": -0.0030642276184455917,
+        "std": 0.007843116739788755
+      },
+      {
+        "feature": "Fedu",
+        "importance": -0.003357480554983655,
+        "std": 0.008718933844436033
+      },
+      {
+        "feature": "freetime",
+        "importance": -0.003416122973994018,
+        "std": 0.00521821403720175
+      },
+      {
+        "feature": "traveltime",
+        "importance": -0.004904807279972179,
+        "std": 0.006731460718277517
+      },
+      {
+        "feature": "goout",
+        "importance": -0.0051310793287370204,
+        "std": 0.009821610774389344
+      },
+      {
+        "feature": "sex",
+        "importance": -0.005700926258398392,
+        "std": 0.009805095374322375
+      },
+      {
+        "feature": "Fjob",
+        "importance": -0.006451167861598023,
+        "std": 0.01713569906633518
+      },
+      {
+        "feature": "reason",
+        "importance": -0.008540307434985045,
+        "std": 0.004930748796550778
+      },
+      {
+        "feature": "guardian",
+        "importance": -0.00906320979363796,
+        "std": 0.007661122449747878
+      },
+      {
+        "feature": "school",
+        "importance": -0.010817722750981057,
+        "std": 0.0024817558037245916
+      },
+      {
+        "feature": "activities",
+        "importance": -0.011931372565466319,
+        "std": 0.006672266463143479
+      },
+      {
+        "feature": "internet",
+        "importance": -0.017574795168430864,
+        "std": 0.0066552330597677185
+      }
+    ],
+    "Decision Tree": [
+      {
+        "feature": "G2",
+        "importance": 0.5660247538182781,
+        "std": 0.04791553400187301
+      },
+      {
+        "feature": "G1",
+        "importance": 0.06108511316853208,
+        "std": 0.02110654190229532
+      },
+      {
+        "feature": "Fjob",
+        "importance": 0.024392810775695512,
+        "std": 0.013131815918978669
+      },
+      {
+        "feature": "age",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "studytime",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "failures",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fedu",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Medu",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "freetime",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "famrel",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "goout",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Dalc",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "health",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Walc",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "absences",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "traveltime",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "school",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "sex",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "famsize",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "address",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Pstatus",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Mjob",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "reason",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "guardian",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "schoolsup",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "famsup",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "paid",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "activities",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "nursery",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "higher",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "internet",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "romantic",
+        "importance": 0.0,
+        "std": 0.0
+      }
+    ],
+    "Random Forest": [
+      {
+        "feature": "G2",
+        "importance": 0.4690299051479461,
+        "std": 0.04657705943957766
+      },
+      {
+        "feature": "G1",
+        "importance": 0.18786217935584312,
+        "std": 0.04036250464050896
+      },
+      {
+        "feature": "Medu",
+        "importance": 0.011853818342661037,
+        "std": 0.010378261064786502
+      },
+      {
+        "feature": "studytime",
+        "importance": 0.00613239257947989,
+        "std": 0.0071091707459221215
+      },
+      {
+        "feature": "famsize",
+        "importance": 0.0049983140549178405,
+        "std": 0.005525844101507444
+      },
+      {
+        "feature": "internet",
+        "importance": 0.003342232525264749,
+        "std": 0.005788916544467776
+      },
+      {
+        "feature": "Fjob",
+        "importance": 0.002221472913296818,
+        "std": 0.004442945826593637
+      },
+      {
+        "feature": "failures",
+        "importance": 0.0018883745298762578,
+        "std": 0.010592341294754351
+      },
+      {
+        "feature": "higher",
+        "importance": 0.0005553682283242045,
+        "std": 0.002420793983718431
+      },
+      {
+        "feature": "schoolsup",
+        "importance": 0.000482003900462763,
+        "std": 0.006841032117275377
+      },
+      {
+        "feature": "Pstatus",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "address",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "sex",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "school",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fedu",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "nursery",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "paid",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "activities",
+        "importance": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "freetime",
+        "importance": -5.1635942934114e-06,
+        "std": 0.006093186622866893
+      },
+      {
+        "feature": "Dalc",
+        "importance": -0.0008914646955821337,
+        "std": 0.006473485168263458
+      },
+      {
+        "feature": "Walc",
+        "importance": -0.0013330669194407507,
+        "std": 0.008351098969268146
+      },
+      {
+        "feature": "famrel",
+        "importance": -0.0016712682792660249,
+        "std": 0.0039784142670907605
+      },
+      {
+        "feature": "Mjob",
+        "importance": -0.0016712682792660249,
+        "std": 0.0039784142670907605
+      },
+      {
+        "feature": "traveltime",
+        "importance": -0.0027854471321100416,
+        "std": 0.004824535954611611
+      },
+      {
+        "feature": "age",
+        "importance": -0.0027888895283056494,
+        "std": 0.006928799176232058
+      },
+      {
+        "feature": "guardian",
+        "importance": -0.0028228964106181754,
+        "std": 0.006063819639309713
+      },
+      {
+        "feature": "famsup",
+        "importance": -0.005013804837798075,
+        "std": 0.005542969806348309
+      },
+      {
+        "feature": "absences",
+        "importance": -0.005209683716877822,
+        "std": 0.009231323158461214
+      },
+      {
+        "feature": "romantic",
+        "importance": -0.006129704888739896,
+        "std": 0.006563464506271522
+      },
+      {
+        "feature": "goout",
+        "importance": -0.006129704888739896,
+        "std": 0.006563464506271522
+      },
+      {
+        "feature": "reason",
+        "importance": -0.0072421625434861085,
+        "std": 0.00531429442558835
+      },
+      {
+        "feature": "health",
+        "importance": -0.007799251969908117,
+        "std": 0.0051058089308767705
+      }
+    ]
+  },
+  "defaults": {
+    "age": 17.0,
+    "Medu": 3.0,
+    "Fedu": 2.0,
+    "traveltime": 1.0,
+    "studytime": 2.0,
+    "failures": 0.0,
+    "famrel": 4.0,
+    "freetime": 3.0,
+    "goout": 3.0,
+    "Dalc": 1.0,
+    "Walc": 2.0,
+    "health": 4.0,
+    "absences": 4.0,
+    "G1": 11.0,
+    "G2": 11.0,
+    "school": "GP",
+    "sex": "F",
+    "address": "U",
+    "famsize": "GT3",
+    "Pstatus": "T",
+    "Mjob": "other",
+    "Fjob": "other",
+    "reason": "course",
+    "guardian": "mother",
+    "schoolsup": "no",
+    "famsup": "yes",
+    "paid": "no",
+    "activities": "yes",
+    "nursery": "yes",
+    "higher": "yes",
+    "internet": "yes",
+    "romantic": "no"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  }
+}

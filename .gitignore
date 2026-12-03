@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit these)
+.env
+.streamlit/secrets.toml
+
+# NOTE: models/*.joblib and data/raw/*.csv are intentionally NOT ignored,
+# because Streamlit Community Cloud needs them in the repository.
